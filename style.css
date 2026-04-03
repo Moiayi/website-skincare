@@ -1,0 +1,338 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+body {
+    background-color: #f9f9f9;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+header {
+    background-color: #ff74a3;
+    color: white;
+    padding: 1rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+nav a:hover {
+    text-underline-offset: 5px;
+    text-decoration: underline;
+}
+.hero {
+    text-align: center;
+    padding: 50px 20px;
+}
+.hero h1 {
+    color: #ff74a3;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+.product-rating {
+    color: #FFC107;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+.review-count {
+    color: #666;
+    font-size: 13px;
+}
+.hero img {
+    /* position: absolute; */
+    width: 1400px;
+    height: 500px;
+    border-radius: 5px;
+    /* object-fit: cover; */
+    z-index: -1;
+    /* filter: brightness(0.65); */
+    transition: transform 2s ease;
+}
+
+.hero:hover img {
+    transform: scale(1.05);
+}
+.container {
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 20px;
+}
+.content-wrapper, .form-container {
+    flex: 1;
+}
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    padding: 20px 0;
+}
+.product-card {
+    background: white;
+    border: none; 
+    border-radius: 15px;
+    text-align: center;
+    padding: 20px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05); 
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.product-card:hover {
+    transform: translateY(-10px); 
+    box-shadow: 0 15px 30px rgba(255, 116, 163, 0.2);
+}
+.product-card img {
+    width: 100%;
+    height: 250px; 
+    object-fit: cover; 
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+.product-card h3 {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #333;
+}
+.product-card p {
+    font-weight: bold;
+    color: #666;
+    margin-bottom: 15px;
+}
+.buy-btn {
+    background-color: #ff74a3;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s;
+    width: fit-content;
+    align-self: center; 
+}
+
+.buy-btn:hover {
+    background-color: #cf3e7f;
+    box-shadow: 0 5px 15px rgba(207, 62, 127, 0.3);
+}
+.form-container {
+    background: white;
+    width: 90%;          
+    max-width: 600px;   
+    margin: 40px auto;   
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+.form-group {
+    margin-bottom: 15px;
+}
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+}
+.form-group input, .form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+.footer {
+    background-color: #ffcfd7;
+    padding: 60px 0 0;
+    color: #374151;
+    border-radius: 15px;
+    width: 90%;
+    margin: auto;
+    margin-top: 20px;
+}
+.footer-container {
+    max-width: 1500px;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    h3{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 20px;
+    }
+    p{
+        font-size: 18px;
+    }
+}
+.footer-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #1f2937;
+    margin-bottom: 20px;
+}
+.contact-email {
+    color: #6b7280;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+.brand-logo {
+    margin-right: 20px;
+    span{
+        font-size: 30px;
+    }
+}
+.brand-text {
+    font-size: 24px;
+    font-weight: 300;
+    color: #1f2937;
+    letter-spacing: 2px;
+}
+.distributor-text {
+    font-size: 14px;
+    color: #6b7280;
+    margin-top: 2px;
+}
+.footer-links {
+    list-style: none;
+}
+.footer-links li {
+    margin-bottom: 12px;
+    margin-left: 80px;
+}
+.footer-links a {
+    color: #6b7280;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+.footer-links a:hover {
+    color: #1f2937;
+}
+.newsletter-column {
+    max-width: 300px;
+
+}
+.newsletter-description {
+    color: #6b7280;
+    font-size: 14px;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+.coupon-banner {
+    background-color: #fce7f3;
+    padding: 8px 12px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.heart {
+    font-size: 16px;
+}
+.coupon-text {
+    font-size: 13px;
+    font-weight: 600;
+    color: #1f2937;
+}
+.newsletter-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+.email-input {
+    padding: 12px 16px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 14px;
+    background-color: white;
+    transition: border-color 0.3s ease;
+}
+.email-input:focus {
+    outline: none;
+    border-color: #6b7280;
+}
+.signup-btn {
+    width: 120px;
+    background-color: #000000;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 2px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.signup-btn:hover {
+    background-color: #1f2937;
+}
+.social-icons {
+    display: flex;
+    gap: 12px;
+}
+.social-icon {
+    width: 32px;
+    height: 32px;
+    background-color: #ffcfd7;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+.social-icon:hover {
+    background-color: #d1d5db;
+}
+.footer-bottom {
+    border-top: 1px solid #e5e7eb;
+    margin-top: 40px;
+    padding: 20px 0;
+}
+.footer-bottom-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.copyright {
+    color: #6b7280;
+    font-size: 13px;
+}
+.payment-icons {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+.payment-icon {
+    height: 24px;
+    width: 38px;
+    object-fit: contain;
+    background-color: white;
+    border-radius: 4px;
+    padding: 2px;
+    border: 1px solid #e5e7eb;
+}
